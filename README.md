@@ -49,5 +49,3 @@ Open `MachineLearningProject.ipynb`, select the Python kernel for `.venv`, and c
 ## Data source and credit
 
 We used the August 2026 snapshot of the [Retrosheet Daily Logs](https://www.retrosheet.org/downloads/csvdownloads.html), which contains game records and team box scores through the 2025 season.
-
-The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at 20 Sunset Rd., Newark, DE 19711.
